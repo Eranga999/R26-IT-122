@@ -265,6 +265,33 @@ Stores:
 
 ---
 
+
+### Offline Map and Wildlife Alert Service
+
+HeritageAR now includes an offline map focused on the Sigiriya heritage area. Locally bundled geographic data is used to display landmarks, sub-landmarks, walking paths, facilities, viewpoints, and wildlife warning areas without requiring an internet connection.
+
+- GPS-based foreground monitoring while the offline map is open
+- Offline elephant activity and Asian giant honeybee warning zones
+- Approach, entry, and exit alert-state handling
+- Local notifications and in-app safety warnings
+- Local processing of location data; warning areas are approximate and do not track live animals
+
+### Offline AR Signboard Translation
+
+The application now provides camera-based offline signboard translation. It captures signboard images, performs on-device OCR, matches known heritage phrases, and uses an offline translation model or dictionary fallback when available.
+
+- Signboard translation workflows for Sinhala, Tamil, and English
+- Translated text overlaid on the captured camera view
+- Confidence scoring and translation method/status information
+- Support for directions, safety instructions, conservation notices, and heritage information
+- Language resources must be available on the device; English OCR currently provides stronger recognition while Sinhala OCR requires further improvement
+
+### Feature Integration
+
+These features extend fine-grained landmark detection into a complete offline heritage exploration workflow by combining landmark recognition, local heritage information, offline mapping, camera-based multilingual signboard translation, and location-aware visitor safety alerts.
+
+---
+
 ## 📈 Future Enhancements
 
 - 3D historical reconstruction
