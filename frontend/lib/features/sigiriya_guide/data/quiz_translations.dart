@@ -172,22 +172,28 @@ const List<QuizQuestionData> _englishQuestions = [
         'The site had earlier served as a Buddhist monastery before being transformed by King Kashyapa.',
   ),
   QuizQuestionData(
-    question: 'What is the best description of the treasure hunt mechanic?',
+    question: 'What remains visible at Sigiriya’s Lion Gate?',
     options: [
-      'One fixed route with no progress',
-      'Clue-based discovery with rewards',
-      'Only reading long paragraphs',
-      'Random guessing game',
+      'Two giant lion paws',
+      'A stone elephant',
+      'A bronze peacock',
+      'A row of carved horses',
     ],
-    correctIndex: 1,
+    correctIndex: 0,
     explanation:
-        'The gamified layer is designed around clue trails, discovery, and achievements.',
+        'The massive lion paws beside the staircase are the surviving parts of the monumental Lion Gate.',
   ),
   QuizQuestionData(
-    question: 'How many questions are included in this quiz set?',
-    options: ['5', '7', '10', '12'],
-    correctIndex: 2,
-    explanation: 'This quiz set contains 10 multiple-choice questions.',
+    question: 'What major structure stood on top of Sigiriya Rock?',
+    options: [
+      'A royal palace complex',
+      'A railway station',
+      'A port and lighthouse',
+      'A tea factory',
+    ],
+    correctIndex: 0,
+    explanation:
+        'The summit contains the remains of King Kashyapa’s palace complex, including foundations and water features.',
   ),
 ];
 
@@ -244,16 +250,16 @@ const List<QuizQuestionData> _chineseQuestions = [
     explanation: '该遗址早期曾是一座佛教寺院，后来被卡西帕国王改造。',
   ),
   QuizQuestionData(
-    question: '对寻宝游戏机制的最佳描述是什么？',
-    options: ['一条没有进展的固定路线', '基于线索的探索与奖励', '只阅读长段落', '随机猜测游戏'],
-    correctIndex: 1,
-    explanation: '游戏化层面围绕线索路径、探索和成就来设计。',
+    question: '锡吉里耶狮门还留有什么遗迹？',
+    options: ['两只巨大的狮爪', '一头石象', '一只青铜孔雀', '一排石刻马匹'],
+    correctIndex: 0,
+    explanation: '楼梯旁巨大的狮爪是纪念性狮门仅存的部分。',
   ),
   QuizQuestionData(
-    question: '这套测验共包含多少道题？',
-    options: ['5', '7', '10', '12'],
-    correctIndex: 2,
-    explanation: '这套测验包含10道选择题。',
+    question: '锡吉里耶岩顶曾建有什么重要建筑？',
+    options: ['皇家宫殿建筑群', '火车站', '港口和灯塔', '茶叶工厂'],
+    correctIndex: 0,
+    explanation: '山顶留有卡西亚伯国王宫殿建筑群的遗迹，包括地基和水景。',
   ),
 ];
 
@@ -350,23 +356,16 @@ const List<QuizQuestionData> _spanishQuestions = [
         'El sitio había servido antes como monasterio budista antes de ser transformado por el Rey Kashyapa.',
   ),
   QuizQuestionData(
-    question:
-        '¿Cuál es la mejor descripción del mecanismo de búsqueda del tesoro?',
-    options: [
-      'Una ruta fija sin progreso',
-      'Descubrimiento basado en pistas con recompensas',
-      'Solo leer párrafos largos',
-      'Juego de adivinación aleatoria',
-    ],
-    correctIndex: 1,
-    explanation:
-        'La capa gamificada está diseñada en torno a rutas de pistas, descubrimiento y logros.',
+    question: '¿Qué queda visible en la Puerta del León de Sigiriya?',
+    options: ['Dos enormes patas de león', 'Un elefante de piedra', 'Un pavo real de bronce', 'Una fila de caballos tallados'],
+    correctIndex: 0,
+    explanation: 'Las enormes patas de león junto a la escalinata son los restos visibles de la monumental Puerta del León.',
   ),
   QuizQuestionData(
-    question: '¿Cuántas preguntas incluye este conjunto de cuestionario?',
-    options: ['5', '7', '10', '12'],
-    correctIndex: 2,
-    explanation: 'Este conjunto de cuestionario contiene 10 preguntas de opción múltiple.',
+    question: '¿Qué importante estructura se alzaba en la cima de Sigiriya?',
+    options: ['Un complejo de palacio real', 'Una estación de tren', 'Un puerto y un faro', 'Una fábrica de té'],
+    correctIndex: 0,
+    explanation: 'En la cima quedan restos del complejo palaciego del rey Kashyapa, incluidos cimientos y elementos de agua.',
   ),
 ];
 
@@ -423,16 +422,16 @@ const List<QuizQuestionData> _hindiQuestions = [
     explanation: 'यह स्थल राजा काश्यप द्वारा रूपांतरित होने से पहले एक बौद्ध मठ के रूप में कार्य करता था।',
   ),
   QuizQuestionData(
-    question: 'खजाना खोज तंत्र का सबसे अच्छा विवरण क्या है?',
-    options: ['बिना प्रगति के एक निश्चित मार्ग', 'पुरस्कारों के साथ सुराग-आधारित खोज', 'केवल लंबे पैराग्राफ पढ़ना', 'यादृच्छिक अनुमान खेल'],
-    correctIndex: 1,
-    explanation: 'गेमीफाइड परत सुराग पथ, खोज और उपलब्धियों के आसपास डिज़ाइन की गई है।',
+    question: 'सिगिरिया के सिंह द्वार पर आज क्या दिखाई देता है?',
+    options: ['सिंह के दो विशाल पंजे', 'पत्थर का हाथी', 'कांस्य का मोर', 'नक्काशीदार घोड़ों की कतार'],
+    correctIndex: 0,
+    explanation: 'सीढ़ियों के पास बचे विशाल पंजे स्मारकीय सिंह द्वार के शेष भाग हैं।',
   ),
   QuizQuestionData(
-    question: 'इस क्विज़ सेट में कितने प्रश्न शामिल हैं?',
-    options: ['5', '7', '10', '12'],
-    correctIndex: 2,
-    explanation: 'इस क्विज़ सेट में 10 बहुविकल्पीय प्रश्न हैं।',
+    question: 'सिगिरिया चट्टान के शिखर पर कौन-सी प्रमुख संरचना थी?',
+    options: ['शाही महल परिसर', 'रेलवे स्टेशन', 'बंदरगाह और प्रकाशस्तंभ', 'चाय का कारखाना'],
+    correctIndex: 0,
+    explanation: 'शिखर पर राजा कश्यप के महल परिसर के अवशेष हैं, जिनमें नींव और जल-सुविधाएँ शामिल हैं।',
   ),
 ];
 
@@ -489,20 +488,15 @@ const List<QuizQuestionData> _arabicQuestions = [
     explanation: 'كان الموقع في السابق ديراً بوذياً قبل أن يحوّله الملك كاشيابا.',
   ),
   QuizQuestionData(
-    question: 'ما أفضل وصف لآلية البحث عن الكنز؟',
-    options: [
-      'مسار ثابت بلا تقدم',
-      'اكتشاف قائم على الأدلة مع مكافآت',
-      'قراءة فقرات طويلة فقط',
-      'لعبة تخمين عشوائية',
-    ],
-    correctIndex: 1,
-    explanation: 'تم تصميم الطبقة المُلعَبة حول مسارات الأدلة والاكتشاف والإنجازات.',
+    question: 'ما الذي لا يزال ظاهرًا عند بوابة الأسد في سيغيريا؟',
+    options: ['قدما أسد ضخمتان', 'فيل حجري', 'طاووس برونزي', 'صف من الخيول المنحوتة'],
+    correctIndex: 0,
+    explanation: 'قدما الأسد الضخمتان بجانب الدرج هما الجزءان الباقيان من بوابة الأسد الأثرية.',
   ),
   QuizQuestionData(
-    question: 'كم عدد الأسئلة المتضمنة في هذه المجموعة؟',
-    options: ['5', '7', '10', '12'],
-    correctIndex: 2,
-    explanation: 'تحتوي هذه المجموعة على 10 أسئلة اختيار من متعدد.',
+    question: 'ما المبنى المهم الذي كان قائمًا على قمة صخرة سيغيريا؟',
+    options: ['مجمع قصر ملكي', 'محطة قطار', 'ميناء ومنارة', 'مصنع شاي'],
+    correctIndex: 0,
+    explanation: 'تضم القمة بقايا مجمع قصر الملك كاشيابا، بما في ذلك الأساسات والمنشآت المائية.',
   ),
 ];
